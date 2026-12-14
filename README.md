@@ -60,7 +60,7 @@
 | **[ci-cd-teste-exemplo](https://github.com/AlexandreLuan/ci-cd-teste-exemplo)** | `GitHub Actions` • `Docker` • `Allure` | Pipeline de integração contínua (CI/CD) com execução automatizada em contêiner e geração de relatórios. |
 | **[hub-de-leitura-teste-ui1](https://github.com/AlexandreLuan/hub-de-leitura-teste-ui1)** | `Cypress` • `JavaScript` • `Fixtures` | Testes automatizados de interface com interceptação de requisições HTTP (`cy.intercept`) e massa de dados. |
 | **[teste-cy-base-ex](https://github.com/AlexandreLuan/teste-cy-base-ex)** | `Cypress` • `Node.js` | Estrutura base para automação de testes funcionais e validação de fluxos web. |
-
+| **[k6-test-Ale](https://github.com/AlexandreLuan/k6-test-Ale)** | `K6` • `JavaScript` • `API` | Testes de performance em APIs (Smoke, Load, Stress, Spike e Soak) e análise de métricas. |
 ---
 
 ### 🌐 Conecte-se comigo
