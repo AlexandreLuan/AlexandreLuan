@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Alexandre!+%F0%9F%91%8B;QA+Engineer+%7C+Test+Automation;Cypress+%E2%80%A2+BDD+%E2%80%A2+API+%E2%80%A2+CI%2FCD" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Alexandre!+%F0%9F%91%8B;QA+Engineer+%7C+Test+Automation;Cypress+%E2%80%A2+BDD+%E2%80%A2+API+%E2%80%A2+Performance+%E2%80%A2+CI%2FCD" alt="Typing SVG" />
+</a>
 </div>
 
 ---
@@ -21,6 +21,7 @@
 <div align="center">
   <img src="https://img.shields.io/badge/-Cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e" alt="Cypress" />
   <img src="https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white" alt="Cucumber" />
+  <img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white" alt="k6" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
   <img src="https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white" alt="Swagger" />
 </div>
